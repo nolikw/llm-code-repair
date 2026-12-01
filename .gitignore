@@ -7,4 +7,13 @@ wheels/
 *.egg-info
 
 # Virtual environments
-.venv
+.venv/
+
+# IDE
+.idea/
+
+# Testing
+.pytest_cache/
+
+# Environment variables
+.env
